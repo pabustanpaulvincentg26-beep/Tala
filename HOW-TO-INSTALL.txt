@@ -1,0 +1,18 @@
+TALA - install on your iPhone (free, about 10 minutes, one time)
+
+1. Tap Tala-iPhone.zip in the Files app to unzip it.
+2. In Safari, go to github.com and make a free account.
+   Your username becomes part of the app's address.
+3. Tap the "aA" button in the address bar, then "Request Desktop Website".
+4. Tap "+" > New repository. Name it: tala. Leave it Public. Tap Create.
+5. Tap "uploading an existing file". Choose all 6 files inside the
+   Tala-iPhone folder (index.html, sw.js, manifest.webmanifest and
+   the 3 icon PNGs). Do not choose this text file. Tap "Commit changes".
+6. Open Settings > Pages. Under "Branch", pick "main" and "/ (root)",
+   then tap Save. Wait about a minute.
+7. Open https://YOUR-USERNAME.github.io/tala in Safari.
+   Tap Share > Add to Home Screen > Add.
+
+Tala now has its own icon, opens full screen and works offline.
+Your money data stays on your iPhone and is never uploaded to GitHub.
+Back it up now and then: Settings (gear icon) > Download backup.
